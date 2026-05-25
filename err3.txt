@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Hp Elitebook\vision_assistant\run_test.py", line 6, in <module>
+    code = compile(f.read(), "main.py", "exec")
+                   ~~~~~~^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x90 in position 2709: character maps to <undefined>

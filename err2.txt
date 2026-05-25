@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\Hp Elitebook\vision_assistant\main.py", line 51, in <module>
+    from voice_commands       import VoiceCommandListener
+  File "C:\Users\Hp Elitebook\vision_assistant\voice_commands.py", line 59, in <module>
+    class VoiceCommandListener:
+    ...<186 lines>...
+            return self._running and self.available
+  File "C:\Users\Hp Elitebook\vision_assistant\voice_commands.py", line 225, in VoiceCommandListener
+    def list_commands(self) -> List[str]:
+                               ^^^^
+NameError: name 'List' is not defined. Did you mean: 'list'?
